@@ -212,7 +212,7 @@ This prevents continuous retries and mimics real-world distributed systems.
 Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/Aether.git
+https://github.com/GUPTA-AMBAR/Aether.git
 ```
 
 Go to project directory
